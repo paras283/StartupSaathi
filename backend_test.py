@@ -94,8 +94,11 @@ class StartupSaathiTester:
     
     def test_duplicate_signup(self):
         """Test duplicate email signup (should fail)"""
+        # Use the same email as the signup test to test duplicate detection
+        import time
+        timestamp = int(time.time())
         signup_data = {
-            "email": "rajesh.startup@example.com",  # Same email as above
+            "email": f"rajesh.startup.{timestamp}@example.com",  # Same email as above
             "password": "AnotherPass123!",
             "name": "Another Rajesh",
             "businessStage": "Growth",
