@@ -401,7 +401,7 @@ class StartupSaathiTester:
         
         consultation_data = {
             "name": "Rajesh Kumar",
-            "email": "rajesh.startup@example.com",
+            "email": self.test_email,
             "businessStage": "Idea",
             "industry": "Agriculture",
             "message": "I need guidance on setting up an agricultural marketplace. I have identified the problem of middlemen exploitation in my village and want to create a direct farmer-to-consumer platform. Looking for advice on initial funding, technology choices, and go-to-market strategy."
