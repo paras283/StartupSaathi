@@ -128,11 +128,8 @@ class StartupSaathiTester:
     
     def test_login(self):
         """Test user login"""
-        # Use the same email as signup test
-        import time
-        timestamp = int(time.time())
         login_data = {
-            "email": f"rajesh.startup.{timestamp}@example.com",
+            "email": self.test_email,
             "password": "SecurePass123!"
         }
         
