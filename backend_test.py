@@ -160,10 +160,8 @@ class StartupSaathiTester:
     
     def test_invalid_login(self):
         """Test login with invalid credentials"""
-        import time
-        timestamp = int(time.time())
         login_data = {
-            "email": f"rajesh.startup.{timestamp}@example.com",
+            "email": self.test_email,
             "password": "WrongPassword123!"
         }
         
