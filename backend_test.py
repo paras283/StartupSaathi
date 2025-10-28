@@ -60,11 +60,8 @@ class StartupSaathiTester:
     
     def test_signup(self):
         """Test user signup"""
-        # Use timestamp to ensure unique email
-        import time
-        timestamp = int(time.time())
         signup_data = {
-            "email": f"rajesh.startup.{timestamp}@example.com",
+            "email": self.test_email,
             "password": "SecurePass123!",
             "name": "Rajesh Kumar",
             "businessStage": "Idea",
