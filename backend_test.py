@@ -19,6 +19,10 @@ class StartupSaathiTester:
         self.auth_token = None
         self.user_data = None
         self.test_results = []
+        # Use timestamp to ensure unique email for each test run
+        import time
+        timestamp = int(time.time())
+        self.test_email = f"rajesh.startup.{timestamp}@example.com"
         
     def log_test(self, test_name, success, message, response_data=None):
         """Log test results"""
